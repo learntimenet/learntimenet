@@ -8,7 +8,7 @@ We build free websites that help people learn something new every day, and free 
 | ------------------------------------------------------- | ---------------------------------------------------------------------------------- |
 | **[learntime.net](https://learntime.net/)**             | Articles, quizzes, interview questions, playgrounds and free tools for developers. |
 | **[kids.learntime.net](https://kids.learntime.net/)**   | Little games to learn numbers, letters and colors.                                 |
-| **[islam.learntime.net](https://islam.learntime.net/)** | Little games to learn the Arabic letters and the basics of Islam.                  |
+| **[deen.learntime.net](https://deen.learntime.net/)**   | Little games to learn the Arabic letters and the basics of Deen.                  |
 
 ## Free extensions
 
